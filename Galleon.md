@@ -25,6 +25,6 @@ Galleon-test for the Tezos `zeronet`
 
 [Delegating Tez](https://youtu.be/C6-lEA3HAec)
 
-## FAQ
+## Frequently asked questions
 
 We will be adding further Q+A here soon based on user feedback.
