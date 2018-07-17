@@ -1,6 +1,6 @@
 ## Downloads
 
-### Version 0.1.0b (July 16, 2018)
+### Version 0.1.0b (July 17, 2018)
 
 Galleon for the Tezos `betanet`
 
