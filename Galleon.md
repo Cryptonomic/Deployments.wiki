@@ -28,27 +28,54 @@ MD5 hashes and signed builds coming soon!
 [Delegating Tez](https://youtu.be/C6-lEA3HAec)
 
 ## Frequently asked questions
-_We will try to fix the issues caused by us in our upcoming releases. Thank you for your patience._
+_We will try to fix the issues caused by our wallet in our upcoming releases. Thank you for your patience._
 
 ---
-**Question:** I am stuck at Preparing your account screen.
+**Question:** 
+I'm getting the error 'The provided string doesn't look like hex data' when importing my fundraiser account
 
-**Quick Fix:** Please log out and log back in to your wallet.
+**Answer:** 
+'The provided string doesn't look like hex data' error during importing a fundraiser account shows that a value entered is incorrect.
 
-**Answer:** We have realized that some of the 'Public Key Reveal' operations sent from our back-end gets lost on the way. When you log out and log back in, Galleon will broadcast another 'Public Key Reveal' operation and it should fix the problem.
+We have noticed that some users make a mistake while entering the 15-word seed. Every word should be inputted with a single space in between and no spaces at the end.
+
+i.e; bag analyst system pulse transfer chase gift giraffe neither valley skull either develop salute bid
+
+Please make sure that you don't have a space after the last word. So it should be 'bid' not 'bid '
+
+Leaving a space after any entry is a common mistake. Please double check that you don't have a space after your key hash, e-mail address or activation code.
+
+If you are certain that you have entered your 15-word seed, public key hash, e-mail address and activation code correctly, the only option remaining for an error is your password. Please make sure that you are using the password which you have used when generating the Tezos paper wallet to participate in the Fundraiser back in summer 2017.
+
 
 ---
-**Question:** I am stuck at Add a Delegate process.
+**Question:** 
+I am stuck at Preparing your account screen.
 
-**Quick Fix:** Make sure that your Manager account has more than 0.257 tz.
+**Quick Fix:** 
+Please log out and log back in to your wallet.
 
-**Answer:** Delegate account origination burns a fixed gas of 0.257 tz. When the Manager Account has less than 0.257 tz, or when you try to delegate all of your tez in your Manager Account the operation gets stuck. Please make sure that you allocate 0.257 tz for the burn.
+**Answer:** 
+We have realized that some of the 'Public Key Reveal' operations sent from our back-end gets lost on the way. When you log out and log back in, Galleon will broadcast another 'Public Key Reveal' operation and it should fix the problem.
 
 ---
-**Question:** I am unable to send all Manager Account funds to another address.
+**Question:** 
+I am stuck at Add a Delegate process.
 
-**Quick Fix:** Make sure that you leave 0.000001 tz in your Manager Account
+**Quick Fix:** 
+Make sure that your Manager account has more than 0.257 tz.
 
-**Answer:** We have realized that the network does not allow to completely empty out your Manager Account. Make sure to leave 0.000001 tz in your Manager Account.
+**Answer:** 
+Delegate account origination burns a fixed gas of 0.257 tz. When the Manager Account has less than 0.257 tz, or when you try to delegate all of your tez in your Manager Account the operation gets stuck. Please make sure that you allocate 0.257 tz for the burn.
+
+---
+**Question:** 
+I am unable to send all Manager Account funds to another address.
+
+**Quick Fix:** 
+Make sure that you leave 0.000001 tz in your Manager Account
+
+**Answer:** 
+We have realized that the network does not allow to completely empty out your Manager Account. Make sure to leave 0.000001 tz in your Manager Account.
 
 
