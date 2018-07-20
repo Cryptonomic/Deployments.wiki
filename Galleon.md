@@ -32,6 +32,28 @@ _We will try to fix the issues caused by our wallet in our upcoming releases. Th
 
 ---
 **Question:** 
+Getting stuck while trying to delegate
+
+**Answer:** 
+Most of the time this happens when you try to delegate all your funds in your Manager Account.
+
+Please note that;
+
+1 - The network does not allow you to completely empty out your Manager Account. You should leave at least 0.000001 tz in your Manager Account
+
+2 - Adding a delegate burns 0.257 tz
+
+And unfortunately, our wallet is not checking these in its current release. We will release a fix for this issue in our second release.
+
+So for now, please try adding a delegate with;
+MANAGER_BALANCE - FEE - 0.257 - 0.000001 tz
+
+i.e; if you have 5 tz in your Manager Account and wat to delegate all, try delegating;
+
+5 - 0 (assuming low fee is 0) - 0.257 - 0.000001 = 4.742999 tz
+
+---
+**Question:** 
 I'm getting the error 'The provided string doesn't look like hex data' when importing my fundraiser account
 
 **Answer:** 
