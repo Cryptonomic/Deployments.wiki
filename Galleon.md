@@ -48,7 +48,7 @@ And unfortunately, our wallet is not checking these in its current release. We w
 So for now, please try adding a delegate with;
 MANAGER_BALANCE - FEE - 0.257 - 0.000001 tz
 
-i.e; if you have 5 tz in your Manager Account and wat to delegate all, try delegating;
+i.e; if you have 5 tz in your Manager Account and want to delegate all, try delegating;
 
 5 - 0 (assuming low fee is 0) - 0.257 - 0.000001 = 4.742999 tz
 
