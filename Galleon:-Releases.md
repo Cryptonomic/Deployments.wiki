@@ -1,3 +1,9 @@
+`betanet`: Prerelease of Tezos Mainnet. Use this network to access fundraiser accounts and 'real' tezzies.
+
+`zeronet`: A test network for Tezos.
+
+***
+
 ## Version 0.2.0b (Aug 16, 2018)
 Galleon for the Tezos `betanet`
 
