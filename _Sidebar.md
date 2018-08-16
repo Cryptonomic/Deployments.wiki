@@ -1,4 +1,4 @@
-## [Cryptonomic](https://github.com/Cryptonomic/Deployments/wiki)
+## [Cryptonomic](https://github.com/Cryptonomic/Deployments/wiki/Cryptonomic:-Home)
 
 ### [Galleon](https://github.com/Cryptonomic/Deployments/wiki/Galleon:-Home)
  * [Releases & Download Links](https://github.com/Cryptonomic/Deployments/wiki/Galleon:-Releases)
