@@ -1,4 +1,4 @@
-`betanet`: Prerelease of Tezos Mainnet. Use this network to access fundraiser accounts and 'real' tezzies.
+`betanet`: Pre-release of Tezos Mainnet.
 
 `zeronet`: A test network for Tezos.
 
