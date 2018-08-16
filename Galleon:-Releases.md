@@ -1,6 +1,6 @@
 `betanet`: Pre-release of Tezos Mainnet.
 
-`zeronet`: A test network for Tezos, mostly used by the developers.
+`zeronet`: A test network for Tezos, mostly used by developers.
 
 ***
 
