@@ -1,8 +1,22 @@
-`mainnet`: Pre-release of Tezos Mainnet.
+`mainnet`: Tezos Mainnet.
 
 `zeronet`: A test network for Tezos, mostly used by developers.
+---
 
-***
+## Version 0.3.0b (Oct 1, 2018)
+Galleon for the Tezos `mainnet`
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.3.0b/galleon-prod%20Setup%200.3.0-b.exe)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.3.0b/galleon-prod-0.3.0-b.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.3.0b/galleon-prod_0.3.0-b_amd64.deb)
+
+Galleon-test for the Tezos `zeronet`
+* [Windows](
+https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.3.0b/galleon-test%20Setup%200.3.0-b.exe)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.3.0b/galleon-test-0.3.0-b.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.3.0b/galleon-test_0.3.0-b_amd64.deb)
+
+---
 
 ## Version 0.2.0b (Aug 16, 2018)
 Galleon for the Tezos `mainnet`
