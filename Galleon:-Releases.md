@@ -1,6 +1,7 @@
 `mainnet`: Tezos Mainnet.
 
 `zeronet`: A test network for Tezos, mostly used by developers.
+
 ---
 
 ## Version 0.3.0b (Oct 1, 2018)
