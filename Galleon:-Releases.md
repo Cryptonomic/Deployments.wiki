@@ -5,6 +5,8 @@
 ---
 
 ## Version 0.3.0b (Oct 1, 2018)
+[Release Notes](https://aloha.pheme.app/@umurb/e1de4bc4-80dd-4d8f-95e1-12454509d3cf)
+
 Galleon for the Tezos `mainnet`
 
 * [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.3.0b/galleon-prod%20Setup%200.3.0-b.exe)
@@ -20,6 +22,8 @@ https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.3.0b/galleon-te
 ---
 
 ## Version 0.2.0b (Aug 16, 2018)
+[Release Notes](https://aloha.pheme.app/@umurb/dbaddbb0-84ed-4322-9fb3-2e5f3bfce40e)
+
 Galleon for the Tezos `mainnet`
 
 * [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.2.0b/galleon-prod%20Setup%200.2.0-b.exe)
