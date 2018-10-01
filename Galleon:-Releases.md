@@ -1,6 +1,6 @@
-`mainnet`: Tezos Mainnet.
+`mainnet`: Tezos Main Network.
 
-`zeronet`: A test network for Tezos, mostly used by developers.
+`zeronet`: Tezos Test Network.
 
 ---
 
