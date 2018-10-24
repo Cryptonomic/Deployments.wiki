@@ -1,5 +1,4 @@
 ## Frequently asked questions
-_We will try to fix the issues caused by our wallet in our upcoming releases. Thank you for your patience._
 
 **Question:** 
 I'm getting the error 'The provided string doesn't look like hex data' when importing my fundraiser account
