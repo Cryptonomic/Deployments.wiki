@@ -1,4 +1,4 @@
-## How to install Tezos Wallet App to your Ledger Nano S
+## How to install Tezos Wallet App on your Ledger Nano S
 
 (1) Download and setup [Ledger Live](https://www.ledger.com/pages/ledger-live)
 
