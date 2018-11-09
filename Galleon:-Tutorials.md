@@ -10,7 +10,7 @@
 
 (5) Done!
 
-![ledger-wallet-app](https://user-images.githubusercontent.com/37525692/48143048-01463300-e27c-11e8-8743-d926da1e95cb.gif)
+![ledger-live-tezos](https://user-images.githubusercontent.com/37525692/48273439-f079f680-e40e-11e8-8901-fe14afcd232d.gif)
 
 
 
