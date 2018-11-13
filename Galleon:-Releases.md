@@ -4,6 +4,23 @@
 
 ---
 
+## Version 0.4.0b (Nov 13, 2018)
+[Release Notes](https://aloha.pheme.app/@umurb/e25d7fbc-b40f-48d2-bdff-c4c2f0353818)
+
+Galleon for the Tezos `mainnet`
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.4.0b/Galleon%20Setup%200.4.0-b.exe)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.4.0b/Galleon-0.4.0-b.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.4.0b/Galleon_0.4.0-b_amd64.deb)
+
+Galleon-test for the Tezos `zeronet`
+* [Windows](
+https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.4.0b/Galleon-Test%20Setup%200.4.0-b.exe)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.4.0b/Galleon-Test-0.4.0-b.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.4.0b/Galleon-Test_0.4.0-b_amd64.deb)
+
+---
+
 ## Version 0.3.0b (Oct 1, 2018)
 [Release Notes](https://aloha.pheme.app/@umurb/e1de4bc4-80dd-4d8f-95e1-12454509d3cf)
 
