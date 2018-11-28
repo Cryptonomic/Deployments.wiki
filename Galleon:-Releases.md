@@ -4,6 +4,19 @@
 
 ---
 
+## Version 0.5.0b (Nov 28, 2018)
+[Release Notes](https://aloha.pheme.app/@umurb/9ea9ccca-5311-4c09-b71c-bf82ef4df70e)
+
+**This is a mandatory update.** Older versions of Galleon will not work after the Tezos Protocol upgrade happened on November 27, 2018.
+
+Galleon for the Tezos `mainnet`
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.5.0b/Galleon%20Setup%200.5.0-b.exe)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.5.0b/Galleon-0.5.0-b.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.5.0b/Galleon_0.5.0-b_amd64.deb)
+
+---
+
 ## Version 0.4.0b (Nov 13, 2018)
 [Release Notes](https://aloha.pheme.app/@umurb/e25d7fbc-b40f-48d2-bdff-c4c2f0353818)
 
