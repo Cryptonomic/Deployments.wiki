@@ -1,9 +1,11 @@
 ## Frequently asked questions
 
-**Question:** 
-I'm getting the error 'The provided string doesn't look like hex data' when importing my fundraiser account
+[I'm getting the error 'The provided string doesn't look like hex data' when importing my fundraiser account](#import-fundraiser-hex)
 
-**Answer:** 
+## Their answers
+
+## <a name="import-fundraiser-hex">'The provided string doesn't look like hex data'</a>
+
 'The provided string doesn't look like hex data' error during importing a fundraiser account shows that a value entered is incorrect.
 
 We have noticed that some users make a mistake while entering the 15-word seed. Every word should be inputted with a single space in between and no spaces at the end.
