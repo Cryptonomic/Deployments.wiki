@@ -11,6 +11,7 @@ Galleon for the Tezos `mainnet`
 * [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.6.0b/Galleon%20Setup%200.6.0-b.exe)
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.6.0b/Galleon-0.6.0-b.dmg)
 * [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.6.0b/Galleon_0.6.0-b_amd64.deb)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.6.0b/Galleon-0.6.0-b.x86_64.rpm)
 
 ---
 
