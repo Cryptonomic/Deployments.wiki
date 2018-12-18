@@ -4,6 +4,17 @@
 
 ---
 
+## Version 0.6.1b (Dec 18, 2018)
+
+Galleon for the Tezos `mainnet`
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.6.1b/Galleon%20Setup%200.6.1-b.exe)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.6.1b/Galleon-0.6.1-b.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.6.1b/Galleon_0.6.1-b_amd64.deb)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.6.1b/Galleon-0.6.1-b.x86_64.rpm)
+
+---
+
 ## Version 0.6.0b (Dec 17, 2018)
 
 Galleon for the Tezos `mainnet`
