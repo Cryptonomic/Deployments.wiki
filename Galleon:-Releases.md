@@ -4,7 +4,7 @@
 
 ---
 
-## Version 0.7.0b (Jan 17, 2010)
+## Version 0.7.0b (Jan 17, 2019)
 
 This version fixes a security which reduces the trust required by the wallet in the Tezos node.
 
