@@ -1,6 +1,24 @@
 `mainnet`: Tezos Main Network.
 
-`zeronet`: Tezos Test Network.
+`zeronet`, `alphanet`: Tezos Test Networks.
+
+---
+
+## Version 0.7.0b (Jan 17, 2010)
+
+This version fixes a security which reduces the trust required by the wallet in the Tezos node.
+
+Galleon for the Tezos `mainnet`
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.7.0b/Galleon-0.7.0-b-mainnet.exe)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.7.0b/Galleon-0.7.0-b-mainnet.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.7.0b/Galleon_0.7.0-b_mainnet.deb)
+
+Galleon for the Tezos `alphanet`
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.7.0b/Galleon-0.7.0-b-alphanet.exe)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.7.0b/Galleon-0.7.0-b-alphanet.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.7.0b/Galleon_0.7.0-b_alphanet.deb)
 
 ---
 
