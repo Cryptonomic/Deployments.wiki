@@ -6,7 +6,7 @@
 
 ## Version 0.7.0b (Jan 17, 2019)
 
-This version fixes a security which reduces the trust required by the wallet in the Tezos node.
+This version fixes the blind signature vulnerability and reduces the trust required by the wallet in the Tezos node.
 
 Galleon for the Tezos `mainnet`
 
