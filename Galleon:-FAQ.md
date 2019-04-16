@@ -4,6 +4,10 @@
 
 [Why do I get 'The provided string doesn't look like hex data' error when I am importing my fundraiser account](#import-fundraiser-hex)
 
+[Why are my transactions failing?](#failing-transactions)
+
+[Can I use my Trezor with Galleon](#trezor)
+
 ## Their answers
 
 ## <a name="smart-contracts">Security Notice with Smart Contracts</a>
@@ -25,3 +29,11 @@ Please make sure that you don't have a space after the last word. So it should b
 Leaving a space after any entry is a common mistake. Please double check that you don't have a space after your key hash, e-mail address or activation code.
 
 If you are certain that you have entered your 15-word seed, public key hash, e-mail address and activation code correctly, the only option remaining for an error is your password. Please make sure that you are using the password which you have used when generating the Tezos paper wallet to participate in the Fundraiser back in summer 2017.
+
+## <a name="failing-transactions">Failing Transactions</a>
+
+Most probably you are using an older version of Galleon, which does not support the most recent version of the Protocol. Please upgrade your wallet to the [most recent version](https://github.com/Cryptonomic/Deployments/wiki/Galleon:-Releases) and try sending the same transaction again.
+
+## <a name="trezor">Trezor with Galleon</a>
+
+Galleon does not yet offer support for Trezor. Although it is our roadmap, we do not have an estimated time of release for this feature. At the meantime, we suggest you take a look at [TezBox](https://tezbox.com/) or [SimpleStaking](https://simplestaking.com/) for Trezor support.
