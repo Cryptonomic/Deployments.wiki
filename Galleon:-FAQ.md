@@ -32,7 +32,7 @@ If you are certain that you have entered your 15-word seed, public key hash, e-m
 
 ## <a name="failing-transactions">Failing Transactions</a>
 
-Most probably you are using an older version of Galleon, which does not support the most recent version of the Protocol. Please upgrade your wallet to the [most recent version](https://github.com/Cryptonomic/Deployments/wiki/Galleon:-Releases) and try sending the same transaction again.
+Most probably you are using an older version of Galleon, which does not support the most recent version of the Tezos protocol. Please upgrade your wallet to the [most recent version](https://github.com/Cryptonomic/Deployments/wiki/Galleon:-Releases) and try sending the same transaction again.
 
 ## <a name="trezor">Trezor with Galleon</a>
 
