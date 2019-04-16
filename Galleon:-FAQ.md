@@ -12,7 +12,7 @@
 
 ## <a name="smart-contracts">Security Notice with Smart Contracts</a>
 
-Galleon is not yet capable of locally forging smart contract operations. Due to this incapability, every time you try to interact with a smart contract, the Tezos Node you are connected to will forge the operation on your behalf. Although this sounds fine, it puts some amount of trust between you and the Tezos Node you are connected to. If the Tezos Node you are using is compromised or malicious, it might end up forging a fake transaction without you noticing.
+Galleon is not yet capable of locally forging smart contract operations. Due to this incapability, every time you try to interact with a smart contract, the Tezos Node you are connected to will forge the operation on your behalf. Although this sounds fine, it puts some amount of trust between you and the Tezos Node. If the Tezos Node you are using is compromised or malicious, it might end up forging a fake transaction without you noticing.
 
 Galleon is capable of locally verifying operations such as sending a transaction, originating a delegated address or changing the baker of a delegated address and not allowing you to complete them if something seems off. We are working hard on adding the same verification methods to smart contract interactions and hoping to release it with our upcoming version.
 
