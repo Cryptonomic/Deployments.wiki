@@ -1,8 +1,8 @@
 ## Frequently asked questions
 
-[I'm getting the error 'The provided string doesn't look like hex data' when importing my fundraiser account](#import-fundraiser-hex)
-
 [Why do I see a security notice when I interact with smart contracts?](#smart-contracts)
+
+[Why do I get 'The provided string doesn't look like hex data' error when I am importing my fundraiser account](#import-fundraiser-hex)
 
 ## Their answers
 
