@@ -45,8 +45,13 @@ Galleon does not yet offer support for Trezor. Although it is our roadmap, we do
 If you are using a Ledger Nano S device with another wallet provider and want to switch to Galleon, please follow below steps:
 
 1 - Download the latest version of [Galleon](https://github.com/Cryptonomic/Deployments/wiki/Galleon:-Releases)
+
 2 - Connect your Ledger to your computer, unlock it and go into the Tezos Wallet App
+
 3 - Launch Galleon
+
 4 - Go to settings, scroll down to Hardware Wallet Settings and select the derivation path you used with your other wallet provider.
+
 5 - Go back to login page
+
 6 - Click on Connect with Ledger, and confirm your Ledger to share your public key.
