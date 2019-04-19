@@ -4,6 +4,38 @@
 
 ---
 
+## Version 0.8.0b (Apr 19, 2019)
+
+Smart Contract Interactions & Conseil V2 Support
+
+Galleon for the Tezos `mainnet`
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.0b/Galleon-0.8.0-b.exe)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.0b/Galleon-0.8.0-b.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.0b/Galleon-0.8.0-b.deb)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.0b/Galleon-0.8.0-b.rpm)
+
+Galleon with debug console enabled for troubleshooting purposes
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.0b/Galleon-0.8.0-b-debug.exe)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.0b/Galleon-0.8.0-b-debug.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.0b/Galleon-0.8.0-b-debug.deb)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.0b/Galleon-0.8.0-b-debug.rpm)
+
+| File                       | MD5 Checksums                    |
+| -------------------------- |----------------------------------|
+| Galleon-0.8.0-b.exe        | de617061f2508aa697b8790448f92c40 |
+| Galleon-0.8.0-b.dmg        | 50096714e3e74ba55b72ad92cb53be95 |
+| Galleon-0.8.0-b.deb        | 0d6eb9793d48479c06fa9b92f695ff28 |
+| Galleon-0.8.0-b.rpm        | 2cb692038db70546d1d9d616a2255de4 |
+| Galleon-0.8.0-b-debug.exe  | fb87bbf0893a1917fa2caa5d04deac93 |
+| Galleon-0.8.0-b-debug.dmg  | 4debcc4a225d92aca41816c85d033f85 |
+| Galleon-0.8.0-b-debug.deb  | fe05faa7e16091ff922eea9cec11685c |
+| Galleon-0.8.0-b-debug.rpm  | 1cd527affc2fef84c79c13af41ee15c4 |
+
+
+---
+
 ## Version 0.7.0b (Jan 17, 2019)
 
 This version fixes the blind signature vulnerability and reduces the trust required by the wallet in the Tezos node.
