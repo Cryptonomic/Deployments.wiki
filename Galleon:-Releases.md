@@ -2,6 +2,38 @@
 
 `zeronet`, `alphanet`: Tezos Test Networks.
 
+## Version 0.8.2b (June 14, 2019)
+
+Tactical fixes for compatibility with Athena protocol upgrade
+
+Galleon for the Tezos `mainnet`
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.2b/Galleon-0.8.2-b.exe)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.2b/Galleon-0.8.2-b.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.2b/Galleon-0.8.2-b.deb)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.2b/Galleon-0.8.2-b.rpm)
+
+Galleon with debug console enabled for troubleshooting purposes
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.2b/Galleon-0.8.2-b-debug.exe)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.2b/Galleon-0.8.2-b-debug.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.2b/Galleon-0.8.2-b-debug.deb)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.2b/Galleon-0.8.2-b-debug.rpm)
+
+| File                       | MD5 Checksums                    |
+| -------------------------- |----------------------------------|
+| Galleon-0.8.0-b.exe        | 5A49A7252A80F9225B2B197826BEB853 |
+| Galleon-0.8.0-b.dmg        | 5532be2208a2c1f5bd2513782916f947 |
+| Galleon-0.8.0-b.deb        | ce18e0c94e4693f5a3e517c02cae2362 |
+| Galleon-0.8.0-b.rpm        | 1aa5cd1ca9577f24ada978ea56e4ec2c |
+| Galleon-0.8.0-b-debug.exe  | 13F37C406E7CAABDB77FA41A6CA74B5A |
+| Galleon-0.8.0-b-debug.dmg  | a6dd72d421c4302a659e008952570e15 |
+| Galleon-0.8.0-b-debug.deb  | 2e0e5de4d7de79972fa1023a9c55242b |
+| Galleon-0.8.0-b-debug.rpm  | 0545e824bd8d05a588381f5f6ff593ea |
+
+
+---
+
 ---
 
 ## Version 0.8.1b (June 3, 2019)
