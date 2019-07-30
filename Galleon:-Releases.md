@@ -2,6 +2,40 @@
 
 `zeronet`, `alphanet`: Tezos Test Networks.
 
+## Version 0.8.4b (July 30, 2019)
+
+Tactical fixes for TZ1 account recovery via secret key & 24-word mnemonic new account generation.
+
+Galleon for the Tezos `mainnet`
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.4b/Galleon-0.8.4-b.msi)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.4b/Galleon-0.8.4-b.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.4b/Galleon-0.8.4-b.deb)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.4b/Galleon-0.8.4-b.rpm)
+
+Galleon with debug console enabled for troubleshooting purposes
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.4b/Galleon-0.8.4-b-debug.msi)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.4b/Galleon-0.8.4-b-debug.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.4b/Galleon-0.8.4-b-debug.deb)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.8.4b/Galleon-0.8.4-b-debug.rpm)
+
+| File                       | MD5 Checksums                    |
+| -------------------------- |----------------------------------|
+| Galleon-0.8.4-b.msi        | AF19545EF660526797363536653E68F5 |
+| Galleon-0.8.4-b.dmg        | 9e7f4424931bb7c2392ef9e401c68a83 |
+| Galleon-0.8.4-b.deb        | 4db763e584c8dbf8c4b0bfd8d3cc85ee |
+| Galleon-0.8.4-b.rpm        | 211a94c8fd2aad096e1bab4a4898864d |
+| Galleon-0.8.4-b-debug.msi  | A4C96BAF651F0E66A1C0F1A6B6B08B81 |
+| Galleon-0.8.4-b-debug.dmg  | add7a333eed1836dbb4168f9ab569e2f |
+| Galleon-0.8.4-b-debug.deb  | a9747045d957e33d9fdd37c18336ca59 |
+| Galleon-0.8.4-b-debug.rpm  | f0c57b3e9e95a87864accec2e24875b7 |
+
+
+---
+
+---
+
 ## Version 0.8.2b (June 14, 2019)
 
 Tactical fixes for compatibility with Athena protocol upgrade
