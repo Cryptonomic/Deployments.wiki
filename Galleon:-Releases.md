@@ -2,6 +2,27 @@
 
 `zeronet`, `alphanet`: Tezos Test Networks.
 
+## Version 0.9.0b (October 17, 2019)
+
+Compatibility with Tezos proto5.
+
+Galleon for the Tezos `mainnet`
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon_0.9.0-b.msi)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon-0.9.0-b.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64.deb)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64.rpm)
+
+Galleon with debug console enabled for troubleshooting purposes
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon_0.9.0-b-debug.msi)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon-0.9.0-b-debug.dmg)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64-debug.deb)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64-debug.rpm)
+
+
+---
+
 ## Version 0.8.4b (July 30, 2019)
 
 Tactical fixes for TZ1 account recovery via secret key & 24-word mnemonic new account generation.
@@ -31,8 +52,6 @@ Galleon with debug console enabled for troubleshooting purposes
 | Galleon-0.8.4-b-debug.deb  | a9747045d957e33d9fdd37c18336ca59 |
 | Galleon-0.8.4-b-debug.rpm  | f0c57b3e9e95a87864accec2e24875b7 |
 
-
----
 
 ---
 
