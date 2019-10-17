@@ -20,6 +20,17 @@ Galleon with debug console enabled for troubleshooting purposes
 * [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64-debug.deb)
 * [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64-debug.rpm)
 
+MD5 hashes:
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon_0.9.0-b.msi.md5)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon-0.9.0-b-debug.dmg.md5)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64.deb.md5)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64.rpm.md5)
+
+MD5 hashes for debug builds:
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon_0.9.0-b-debug.msi.md5)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon-0.9.0-b-debug.dmg.md5)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64-debug.deb.md5)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64-debug.rpm.md5)
 
 ---
 
