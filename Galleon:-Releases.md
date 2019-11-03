@@ -8,10 +8,10 @@ Compatibility with Tezos proto5.
 
 Galleon for the Tezos `mainnet`
 
-* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon_0.9.0-b.msi)
-* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon-0.9.0-b.dmg)
-* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64.deb)
-* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64.rpm)
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon_0.9.0-b.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon_0.9.0-b.msi.md5): abd6bf05212233421555c68b994e6be2)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon-0.9.0-b.dmg) (MD5: )
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64.deb)(MD5: )
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64.rpm)(MD5: )
 
 Galleon with debug console enabled for troubleshooting purposes
 
