@@ -10,27 +10,15 @@ Galleon for the Tezos `mainnet`
 
 * [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon_0.9.0-b.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon_0.9.0-b.msi.md5): abd6bf05212233421555c68b994e6be2)
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon-0.9.0-b.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon-0.9.0-b.dmg): e9790fc968785288a64a668274ffca99)
-* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64.deb)([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64.deb): 3e3b3b2f3c4d7bfb5ddc41fa9c0f6cae)
-* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64.rpm)([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64.rpm): d43e2f6e6996c648b717e3bbe67568ae)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64.deb): 3e3b3b2f3c4d7bfb5ddc41fa9c0f6cae)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64.rpm) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64.rpm): d43e2f6e6996c648b717e3bbe67568ae)
 
 Galleon with debug console enabled for troubleshooting purposes
 
-* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon_0.9.0-b-debug.msi)
-* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon-0.9.0-b-debug.dmg)
-* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64-debug.deb)
-* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64-debug.rpm)
-
-MD5 hashes:
-* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon_0.9.0-b.msi.md5)
-* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon-0.9.0-b.dmg.md5)
-* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64.deb.md5)
-* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64.rpm.md5)
-
-MD5 hashes for debug builds:
-* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon_0.9.0-b-debug.msi.md5)
-* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon-0.9.0-b-debug.dmg.md5)
-* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64-debug.deb.md5)
-* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64-debug.rpm.md5)
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon_0.9.0-b-debug.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon_0.9.0-b-debug.msi.md5): cd6ac3df3f3e91281150e019ef21482f)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon-0.9.0-b-debug.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/Galleon-0.9.0-b-debug.dmg.md5): 002a7b36c4ed08274b454b90f27b4769)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64-debug.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon_0.9.0-b_amd64-debug.deb.md5): 3a6abef96bc5dae0f89e5d701e3eec8d)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64-debug.rpm) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.0b/galleon-0.9.0-b.x86_64-debug.rpm.md5): 57f9ad797e8cdfbf2ac30f3ff9ce12ca)
 
 ---
 
