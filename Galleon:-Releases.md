@@ -1,6 +1,22 @@
-`mainnet`: Tezos Main Network.
+## Version 0.9.1b (November 14, 2019)
 
-`zeronet`, `alphanet`: Tezos Test Networks.
+Tezos Protocol 005 bug fixes, Ledger interaction improvements.
+
+Galleon for the Tezos **mainnet**.
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon_0.9.1-b.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon_0.9.1-b.msi.md5): )
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon-0.9.1-b.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon-0.9.1-b.dmg.md5): 8f74af6c24922e4b5a417d4356b09104)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon_0.9.1-b_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon_0.9.1-b_amd64.deb.md5): cc3229e31b23474a5ff9ec23eceacc2c)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon-0.9.0-b.x86_64.rpm) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon-0.9.1-b.x86_64.rpm.md5): 91a6633cc2d791cfdd07ca6d7f741054)
+
+Galleon with debug console enabled for troubleshooting purposes
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon_0.9.0-b-debug.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon_0.9.0-b-debug.msi.md5): cd6ac3df3f3e91281150e019ef21482f)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon-0.9.0-b-debug.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon-0.9.0-b-debug.dmg.md5): 002a7b36c4ed08274b454b90f27b4769)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon_0.9.0-b_amd64-debug.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon_0.9.0-b_amd64-debug.deb.md5): 3a6abef96bc5dae0f89e5d701e3eec8d)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon-0.9.0-b.x86_64-debug.rpm) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon-0.9.0-b.x86_64-debug.rpm.md5): 57f9ad797e8cdfbf2ac30f3ff9ce12ca)
+
+---
 
 ## Version 0.9.0b (October 17, 2019)
 
