@@ -11,10 +11,10 @@ Galleon for the Tezos **mainnet**.
 
 Galleon with debug console enabled for troubleshooting purposes
 
-* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon_0.9.0-b-debug.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon_0.9.0-b-debug.msi.md5): cd6ac3df3f3e91281150e019ef21482f)
-* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon-0.9.0-b-debug.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon-0.9.0-b-debug.dmg.md5): 002a7b36c4ed08274b454b90f27b4769)
-* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon_0.9.0-b_amd64-debug.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon_0.9.0-b_amd64-debug.deb.md5): 3a6abef96bc5dae0f89e5d701e3eec8d)
-* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon-0.9.0-b.x86_64-debug.rpm) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon-0.9.0-b.x86_64-debug.rpm.md5): 57f9ad797e8cdfbf2ac30f3ff9ce12ca)
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon_0.9.1-b-debug.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon_0.9.1-b-debug.msi.md5): )
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon-0.9.1-b-debug.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon-0.9.1-b-debug.dmg.md5): 7f043a42aec376224e716f602b04175b)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon_0.9.1-b-debug_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon_0.9.1-b-debug_amd64.deb.md5): 5399f54ec1c352bf9edc17248764a629)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon-0.9.1-b-debug.x86_64.rpm) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/galleon-0.9.1-b-debug.x86_64.rpm.md5): 2807673a707ab1b67af85ee2dd52b8a6)
 
 ---
 
