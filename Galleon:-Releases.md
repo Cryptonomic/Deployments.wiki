@@ -2,7 +2,7 @@
 
 Tezos Protocol 005 bug fixes, Ledger interaction improvements.
 
-Galleon for the Tezos **mainnet**.
+Galleon for the Tezos `mainnet`.
 
 * [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon%200.9.1-b.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon%200.9.1-b.msi.md5): 569ad12ee15fc0400d38cf6e4edf28d8)
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon-0.9.1-b.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.1b/Galleon-0.9.1-b.dmg.md5): 8f74af6c24922e4b5a417d4356b09104)
