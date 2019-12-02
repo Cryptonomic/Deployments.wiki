@@ -7,7 +7,7 @@ Galleon for the Tezos `mainnet`.
 * [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.2b/Galleon%200.9.2-b.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.2b/Galleon%200.9.2-b.msi.md5): 8aa4c62153d0decaabf4de0161b8895e)
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.2b/Galleon-0.9.2-b.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.2b/Galleon-0.9.2-b.dmg.md5): 82bfe48bb34796ed7b3f0dccfd81afa6)
 * [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.2b/galleon_0.9.2-b_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.2b/galleon_0.9.2-b_amd64.deb.md5): eefa74b02086dd768c4d599d0a9fc84f)
-* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.2b/galleon-0.9.0-b.x86_64.rpm) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.2b/galleon-0.9.2-b.x86_64.rpm.md5): 331f13ecacabd47cc8130d99b0270bbd)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.2b/galleon-0.9.2-b.x86_64.rpm) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.2b/galleon-0.9.2-b.x86_64.rpm.md5): 331f13ecacabd47cc8130d99b0270bbd)
 
 Galleon with debug console enabled for troubleshooting purposes
 
