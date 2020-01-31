@@ -1,4 +1,6 @@
-## Version 0.9.3b (November 29, 2019)
+## Version 0.9.3b (January 31, 2020)
+
+This release includes UX updates based on community feedback following the Protocol 005 delegation changes, links to the [Tezos Telegram Notifier bot](https://tzsnt.fr/) and for MaxOS specifically, app notarization.
 
 Galleon for the Tezos `mainnet`.
 
