@@ -2,11 +2,11 @@
 
 Galleon for the Tezos `mainnet`.
 
-* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b.dmg.md5): 82bfe48bb34796ed7b3f0dccfd81afa6)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b.dmg.md5): b0ebe171239ff4239a84b07335e20b81) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b.dmg.sha1): 14abe572ed5005329a42f846a97ae5aa7c1318c1)
 
 Galleon with debug console enabled for troubleshooting purposes
 
-* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b-debug.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b-debug.dmg.md5): cf20c38393d013c92cfdaab53951bd9e)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b-debug.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b-debug.dmg.md5): 3d4a3ac2f4959198df9bc3f91df3992e) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b-debug.dmg.sha1): 9fc41fcb05b7254b3c4d90a471baf37162af2f31)
 
 ## Version 0.9.2b (November 29, 2019)
 
