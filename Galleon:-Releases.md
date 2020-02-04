@@ -14,6 +14,8 @@ Galleon with debug console enabled for troubleshooting purposes
 
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b-debug.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b-debug.dmg.md5): 3d4a3ac2f4959198df9bc3f91df3992e) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b-debug.dmg.sha1): 9fc41fcb05b7254b3c4d90a471baf37162af2f31)
 
+---
+
 ## Version 0.9.2b (November 29, 2019)
 
 Much like he prior release, 0.9.2b has Tezos Protocol 005 bug fixes and more Ledger interaction improvements.
