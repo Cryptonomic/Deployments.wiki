@@ -4,7 +4,10 @@ This release includes UX updates based on community feedback following the Proto
 
 Galleon for the Tezos `mainnet`.
 
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon%200.9.3-b.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon%200.9.3-b.msi.md5): 8aa4c62153d0decaabf4de0161b8895e) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon%200.9.3-b.msi.sha1): 8aa4c62153d0decaabf4de0161b8895e)
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b.dmg.md5): b0ebe171239ff4239a84b07335e20b81) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/Galleon-0.9.3-b.dmg.sha1): 14abe572ed5005329a42f846a97ae5aa7c1318c1)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/galleon_0.9.3-b_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/galleon_0.9.3-b_amd64.deb.md5): eefa74b02086dd768c4d599d0a9fc84f)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/galleon-0.9.3-b.x86_64.rpm) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.3b/galleon-0.9.3-b.x86_64.rpm.md5): 331f13ecacabd47cc8130d99b0270bbd)
 
 Galleon with debug console enabled for troubleshooting purposes
 
