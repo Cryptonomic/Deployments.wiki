@@ -1,3 +1,11 @@
+## Version 0.9.4b (February 19, 2020)
+
+This is a minor release which removes the requirement to provide the “secret” in order to restore previously activated fund raiser accounts.
+
+Galleon for the Tezos `mainnet`.
+
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon-0.9.4-b.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon-0.9.4-b.dmg.md5): 3fd1be2d323f18f58f9a74f135921ce4) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon-0.9.4-b.dmg.sha1): 839e9b86f4332f502b1cf1d79208bf79c25cc987)
+
 ## Version 0.9.3b (January 31, 2020)
 
 This release includes UX updates based on community feedback following the Protocol 005 delegation changes, links to the [Tezos Telegram Notifier bot](https://tzsnt.fr/) and for MaxOS specifically, app notarization.
