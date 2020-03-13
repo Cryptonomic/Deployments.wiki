@@ -2,9 +2,21 @@
 
 This is a minor release which removes the requirement to provide the “secret” in order to restore previously activated fund raiser accounts.
 
-Galleon for the Tezos `mainnet`.
+Standard Galleon for Tezos chains.
 
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon%200.9.4-b.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon%200.9.4-b.msi.md5): 7d3c0daa1e68878e578be113a50656ce) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon%200.9.4-b.msi.sha1): 05baf12c9018263801d14c81441931743f0874e2)
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon-0.9.4-b.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon-0.9.4-b.dmg.md5): 3fd1be2d323f18f58f9a74f135921ce4) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon-0.9.4-b.dmg.sha1): 839e9b86f4332f502b1cf1d79208bf79c25cc987)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/galleon_0.9.4-b_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/galleon_0.9.4-b_amd64.deb.md5): 1247016968dd0f71f121051c1f26db02) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/galleon_0.9.4-b_amd64.deb.sha1): 9fe26be52ae2e116693b7505aebf79aac9ce1aae)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/galleon-0.9.4-b.x86_64.rpm) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/galleon-0.9.4-b.x86_64.rpm.md5): 48c588ae6ec316a58257e6e7d1e20c59) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/galleon-0.9.4-b.x86_64.rpm.sha1): a7773723f67613c7135e32a35fade10037643155)
+
+Galleon with debug console enabled for troubleshooting purposes.
+
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon%200.9.4-b-debug.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon%200.9.4-b-debug.msi.md5): 82e892544dd08168149b5b0ef2412f8e) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon%200.9.4-b-debug.msi.sha1): 3d7c7767defdd1f9c719afb60de530a07cf92d73)
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon-0.9.4-b-debug.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon-0.9.4-b-debug.dmg.md5): c0234659f205f79fba1f12af06f03205) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/Galleon-0.9.4-b-debug.dmg.sha1): 3afb56bbbb9e3f8bbc1344628830092abfc0761f)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/galleon_0.9.4-b-debug_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/galleon_0.9.4-b-debug_amd64.deb.md5): b78242ff5f1ca14f9f6ab5ebca89a1f9) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/galleon_0.9.4-b-debug_amd64.deb.sha1): f86540e913cc0001cd96cb8d3a9c0be9c1a0f8ff)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/galleon-0.9.4-b-debug.x86_64.rpm) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/galleon-0.9.4-b-debug.x86_64.rpm.md5): 7a519ad44330bbd1f121ce3945913ac2) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_0.9.4b/galleon-0.9.4-b-debug.x86_64.rpm.sha1): 3b6a52d8b86258a3df965fc5601eaca979891364)
+
+---
 
 ## Version 0.9.3b (January 31, 2020)
 
