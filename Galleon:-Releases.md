@@ -1,4 +1,4 @@
-## Version 1.1.0b (May 12, 2020)
+## Version 1.1.1b (May 12, 2020)
 
 Galleon Preview 1.1.1b.
 
