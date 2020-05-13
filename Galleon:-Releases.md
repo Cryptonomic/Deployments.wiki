@@ -1,13 +1,27 @@
+## Version 1.1.0b (May 12, 2020)
+
+Galleon Preview 1.1.1b.
+
+This release is functionally equivalent to 1.1.0b aside from defaulting to `mainnet` and fixing terms & conditions links.
+
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.1b/Galleon%20Preview-1.1.1-b.dmg) -
+ [MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.1b/Galleon%20Preview-1.1.1-b.dmg.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.1b/Galleon%20Preview-1.1.1-b.dmg.sha1)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.1b/galleon_1.1.1-b_amd64.deb) - [MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.1b/galleon_1.1.1-b_amd64.deb.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.1b/galleon_1.1.1-b_amd64.deb.sha1)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.1b/galleon-1.1.1-b.x86_64.rpm) - [MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.1b/galleon-1.1.1-b.x86_64.rpm.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.1b/galleon-1.1.1-b.x86_64.rpm.sha1)
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.1b/Galleon%20Preview%201.1.1-b.msi) - [MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.1b/Galleon%20Preview%201.1.1-b.msi.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.1b/Galleon%20Preview%201.1.1-b.msi.sha1)
+
+---
+
 ## Version 1.1.0b (May 5, 2020)
 
 Galleon Preview 1.1.0b.
 
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/Galleon%20Preview-1.1.0-b.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/Galleon%20Preview-1.1.0-b.dmg.md5): 640131329325e03d8c2e39e6ef20c1fc) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/Galleon%20Preview-1.1.0-b.dmg.sha1): 2819debb8e5def2e328fbfec5374d7530a5c60ea)
-* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/galleon_1.1.0-b_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/galleon_1.1.0-b_amd64.deb.md5): 731db4dccd8112553e2ee2836bbf07b9) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/galleon_1.1.0-b_amd64.deb.sha1): efe9bd3eaaba95e282427dbf34d3b8bed02033a0)*
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/galleon_1.1.0-b_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/galleon_1.1.0-b_amd64.deb.md5): 731db4dccd8112553e2ee2836bbf07b9) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/galleon_1.1.0-b_amd64.deb.sha1): efe9bd3eaaba95e282427dbf34d3b8bed02033a0)
 * [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/galleon-1.1.0-b.x86_64.rpm) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/galleon-1.1.0-b.x86_64.rpm.md5): ba720afbad415a00d39505c3a0589a6d) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/galleon-1.1.0-b.x86_64.rpm.sha1): b47ba77c13ac6d63ecbab61419fdcd727bfbc961)
 * [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/Galleon%20Preview%201.1.0-b.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/Galleon%20Preview%201.1.0-b.msi.md5): 0fb4b31621a66c08cbe27ced5b58a0ec) ([sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.0b/Galleon%20Preview%201.1.0-b.msi.sha1): 8d8a27b2db43aee7e07551386e46506cc87c782f)
 
-*Works with Ubuntu but not Debian
+---
 
 ## Version 0.9.4b (February 19, 2020)
 
