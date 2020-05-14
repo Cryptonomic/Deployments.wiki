@@ -4,10 +4,10 @@ Galleon Preview 1.1.2b.
 
 This release improves rendering of the StakerDAO contract, consolidated delegation UI, new "create file wallet" view, adds localization for decimals, . Also included are UI fixes, improved localization and error messages, branding parameterization, bug fixes.
 
-* 
-* 
-*
-*
+* TBA 
+* TBA 
+* TBA
+* TBA
 
 ---
 
