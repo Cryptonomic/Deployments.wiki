@@ -2,7 +2,7 @@
 
 Galleon Preview 1.1.2b.
 
-This release improves rendering of the StakerDAO contract, consolidated delegation UI, new "create file wallet" view, adds localization for decimals, . Also included are UI fixes, improved localization and error messages, branding parameterization, bug fixes.
+This release improves rendering of the StakerDAO contract, consolidated delegation UI, new "create file wallet" view and adds localization for decimals. Also included are UI fixes, improved localization and error messages, branding parameterization, bug fixes.
 
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/Galleon%20Preview-1.1.2-b.dmg) -
  [MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/Galleon%20Preview-1.1.2-b.dmg.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/Galleon%20Preview-1.1.2-b.dmg.sha1)
