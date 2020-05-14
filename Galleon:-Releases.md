@@ -4,10 +4,11 @@ Galleon Preview 1.1.2b.
 
 This release improves rendering of the StakerDAO contract, consolidated delegation UI, new "create file wallet" view, adds localization for decimals, . Also included are UI fixes, improved localization and error messages, branding parameterization, bug fixes.
 
-* TBA 
-* TBA 
-* TBA
-* TBA
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/Galleon%20Preview-1.1.2-b.dmg) -
+ [MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/Galleon%20Preview-1.1.2-b.dmg.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/Galleon%20Preview-1.1.2-b.dmg.sha1)
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/galleon_1.1.2-b_amd64.deb) - [MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/galleon_1.1.2-b_amd64.deb.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/galleon_1.1.2-b_amd64.deb.sha1)
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/galleon-1.1.2-b.x86_64.rpm) - [MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/galleon-1.1.2-b.x86_64.rpm.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/galleon-1.1.2-b.x86_64.rpm.sha1)
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/Galleon%20Preview%201.1.2-b.msi) - [MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/Galleon%20Preview%201.1.2-b.msi.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.2b/Galleon%20Preview%201.1.2-b.msi.sha1)
 
 ---
 
