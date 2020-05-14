@@ -1,3 +1,16 @@
+## Version 1.1.2b (May 14, 2020)
+
+Galleon Preview 1.1.2b.
+
+This release improves rendering of the StakerDAO contract, consolidated delegation UI, new "create file wallet" view, adds localization for decimals, . Also included are UI fixes, improved localization and error messages, branding parameterization, bug fixes.
+
+* 
+* 
+*
+*
+
+---
+
 ## Version 1.1.1b (May 12, 2020)
 
 Galleon Preview 1.1.1b.
