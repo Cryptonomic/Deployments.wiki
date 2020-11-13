@@ -2,6 +2,13 @@
 
 Earlier releases are available for historical purposes only. [Current version of Galleon](https://github.com/Cryptonomic/Deployments/wiki/Galleon%3A-Releases/) is listed separately.
 
+## Galleon 1.1.4b (July 28, 2020)
+
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.4b/Galleon-1.1.4-b.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.4b/Galleon-1.1.4-b.dmg.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.4b/Galleon-1.1.4-b.dmg.sha1))
+* [Linux (deb)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.4b/galleon_1.1.4-b_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.4b/galleon_1.1.4-b_amd64.deb.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.4b/galleon_1.1.4-b_amd64.deb.sha1))
+* [Linux (rpm)](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.4b/galleon-1.1.4-b.x86_64.rpm) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.4b/galleon-1.1.4-b.x86_64.rpm.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.4b/galleon-1.1.4-b.x86_64.rpm.sha1))
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.4b/Galleon%201.1.4-b.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.4b/Galleon%201.1.4-b.msi.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.4b/Galleon%201.1.4-b.msi.sha1))
+
 ## Version 0.9.4b (February 19, 2020)
 
 This is a minor release which removes the requirement to provide the “secret” in order to restore previously activated fund raiser accounts.
