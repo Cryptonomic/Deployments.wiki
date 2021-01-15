@@ -6,10 +6,10 @@ Windows and Linux users can now get Galleon using app stores. An Apple app store
 
 [Earlier releases](https://github.com/Cryptonomic/Deployments/wiki/Prior-Releases-&-Download-Links) are available for historical purposes only.
 
-## Galleon 1.1.9b (December 31, 2020)
+## Galleon 1.1.10b (January 15, 2020)
 
 It's always better to get Galleon from an app store, especially for automatic updates!
 
-* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.9b/Galleon-1.1.9.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.9b/Galleon-1.1.9.dmg.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.9b/Galleon-1.1.9.dmg.sha1))
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.10b/Galleon-1.1.10.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.10b/Galleon-1.1.10.dmg.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.10b/Galleon-1.1.10.dmg.sha1))
 
 These builds are made from the code available in the [T2 project](https://github.com/Cryptonomic/T2).
