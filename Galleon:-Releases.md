@@ -6,7 +6,7 @@ Windows and Linux users can now get Galleon using app stores. An Apple app store
 
 [Earlier releases](https://github.com/Cryptonomic/Deployments/wiki/Prior-Releases-&-Download-Links) are available for historical purposes only.
 
-## Galleon 1.1.10b (January 15, 2020)
+## Galleon 1.1.10b (January 15, 2021)
 
 It's always better to get Galleon from an app store, especially for automatic updates!
 
