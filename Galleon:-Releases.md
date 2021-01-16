@@ -1,6 +1,6 @@
 # Current Release
 
-Windows and Linux users can now get Galleon using app stores. An Apple app store link is coming soon.
+It's always better to get Galleon from an app store, especially for automatic updates! Windows and Linux users can now get Galleon using app stores.
 - Windows: https://www.microsoft.com/en-us/p/galleon/9mt4b7r52d0g
 - Linux: https://snapcraft.io/galleon
 
@@ -8,7 +8,7 @@ Windows and Linux users can now get Galleon using app stores. An Apple app store
 
 ## Galleon 1.1.10b (January 15, 2021)
 
-It's always better to get Galleon from an app store, especially for automatic updates!
+An Apple app store link is coming soon!
 
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.10b/Galleon-1.1.10.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.10b/Galleon-1.1.10.dmg.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.10b/Galleon-1.1.10.dmg.sha1))
 
