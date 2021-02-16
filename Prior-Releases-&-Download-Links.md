@@ -3,6 +3,10 @@
 Earlier releases are available for historical purposes only. [Current version of Galleon]
 (https://github.com/Cryptonomic/Deployments/wiki/Galleon%3A-Releases/) is listed separately.
 
+## Galleon 1.1.11b (February 12, 2021)
+
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.11b/Galleon-1.1.11.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.11b/Galleon-1.1.11.dmg.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.11b/Galleon-1.1.11.dmg.sha1))
+
 ## Galleon 1.1.10b (January 15, 2021)
 
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.10b/Galleon-1.1.10.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.10b/Galleon-1.1.10.dmg.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.10b/Galleon-1.1.10.dmg.sha1))
