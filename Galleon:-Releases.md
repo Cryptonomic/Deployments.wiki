@@ -9,5 +9,7 @@ It's always better to get Galleon from an app store, especially for automatic up
 ## Galleon 1.1.13b (March 9, 2021)
 
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.13b/Galleon-1.1.13.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.13b/Galleon-1.1.13.dmg.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.13b/Galleon-1.1.13.dmg.sha1))
+* [Linux deb](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.13b/galleon_1.1.13-beta_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.13b/galleon_1.1.13-beta_amd64.deb.md5) [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.13b/galleon_1.1.13-beta_amd64.deb.sha1))
+
 
 These builds are made from the code available in the [T2 project](https://github.com/Cryptonomic/T2).
