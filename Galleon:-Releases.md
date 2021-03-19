@@ -6,10 +6,9 @@ It's always better to get Galleon from an app store, especially for automatic up
 
 [Earlier releases](https://github.com/Cryptonomic/Deployments/wiki/Prior-Releases-&-Download-Links) are available for historical purposes only.
 
-## Galleon 1.1.15b (March 12, 2021)
+## Galleon 1.1.16b (March 19, 2021)
 
-* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.15b/Galleon-1.1.15.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.15b/Galleon-1.1.15.dmg.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.15b/Galleon-1.1.15.dmg.sha1))
-* [Linux deb](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.15b/galleon_1.1.15-beta_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.15b/galleon_1.1.15-beta_amd64.deb.md5) [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.15b/galleon_1.1.15-beta_amd64.deb.sha1))
-
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.16b/Galleon-1.1.16.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.16b/Galleon-1.1.16.dmg.md5), [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.16b/Galleon-1.1.16.dmg.sha1))
+* [Linux deb](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.16b/galleon_1.1.16-beta_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.16b/galleon_1.1.16-beta_amd64.deb.md5) [sha1](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.16b/galleon_1.1.16-beta_amd64.deb.sha1))
 
 These builds are made from the code available in the [T2 project](https://github.com/Cryptonomic/T2).
