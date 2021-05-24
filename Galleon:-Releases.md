@@ -1,4 +1,4 @@
-# Current Release: Galleon 1.1.20b (April 29, 2021)
+# Current Release: Galleon 1.1.21b (May 24, 2021)
 
 It's always better to get Galleon from an app store, especially for automatic updates! Windows and Linux users can now get Galleon using app stores.
 - Windows: https://www.microsoft.com/en-us/p/galleon/9mt4b7r52d0g
@@ -6,8 +6,9 @@ It's always better to get Galleon from an app store, especially for automatic up
 
 ## MacOS & Linux packages
 
-* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.20b/Galleon-1.1.20.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.20b/Galleon-1.1.20.dmg.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.20b/Galleon-1.1.20.dmg.sha1))
-* [Linux deb](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.20b/galleon_1.1.20-beta_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.20b/galleon_1.1.20-beta_amd64.deb.md5) [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.20b/galleon_1.1.20-beta_amd64.deb.sha1))
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.21b/Galleon-1.1.21.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.21b/Galleon-1.1.21.dmg.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.21b/Galleon-1.1.21.dmg.sha1))
+* [Linux deb](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.21b/galleon_1.1.21-beta_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.21b/galleon_1.1.21-beta_amd64.deb.md5) [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.21b/galleon_1.1.21-beta_amd64.deb.sha1))
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.21b/Galleon%201.1.21-beta.msi)
 
 [Earlier releases](https://github.com/Cryptonomic/Deployments/wiki/Prior-Releases-&-Download-Links) are available for historical purposes only.
 
