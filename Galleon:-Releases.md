@@ -4,7 +4,7 @@ It's always better to get Galleon from an app store, especially for automatic up
 - Windows: https://www.microsoft.com/en-us/p/galleon/9mt4b7r52d0g
 - Linux: https://snapcraft.io/galleon
 
-## MacOS & Linux packages
+## Packages for direct installs
 
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.21b/Galleon-1.1.21.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.21b/Galleon-1.1.21.dmg.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.21b/Galleon-1.1.21.dmg.sha1))
 * [Linux deb](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.21b/galleon_1.1.21-beta_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.21b/galleon_1.1.21-beta_amd64.deb.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.21b/galleon_1.1.21-beta_amd64.deb.sha1))
