@@ -1,6 +1,8 @@
 # Current Release: Galleon 1.1.25b (Sep 1, 2021)
 
 It's always better to get Galleon from an app store, especially for automatic updates! Windows and Linux users can now get Galleon using app stores.
+
+- macOS: https://apps.apple.com/us/app/galleon-wallet/id1511962480?mt=12
 - Windows: https://www.microsoft.com/en-us/p/galleon/9mt4b7r52d0g
 - Linux: https://snapcraft.io/galleon
 
