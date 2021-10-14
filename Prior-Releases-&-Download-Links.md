@@ -1,7 +1,6 @@
 # Prior Releases
 
-Earlier releases are available for historical purposes only. [Current version of Galleon]
-(https://github.com/Cryptonomic/Deployments/wiki/Galleon%3A-Releases/) is listed separately.
+Earlier releases are available for historical purposes only. [Current version of Galleon(https://github.com/Cryptonomic/Deployments/wiki/Galleon%3A-Releases/) is listed separately.
 
 ## Galleon 1.1.27b (Oct 6, 2021)
 
