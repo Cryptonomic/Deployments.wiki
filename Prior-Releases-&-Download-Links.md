@@ -2,6 +2,12 @@
 
 Earlier releases are available for historical purposes only. [Current version of Galleon](https://github.com/Cryptonomic/Deployments/wiki/Galleon%3A-Releases/) is listed separately.
 
+## Galleon 1.1.28b (Oct 15, 2021)
+
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.28b/Galleon-1.1.28.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.28b/Galleon-1.1.28.dmg.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.28b/Galleon-1.1.28.dmg.sha1))
+* [Linux deb](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.28b/galleon_1.1.28-beta_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.28b/galleon_1.1.28-beta_amd64.deb.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.28b/galleon_1.1.28-beta_amd64.deb.sha1))
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.28b/Galleon%201.1.28.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.28b/Galleon%201.1.28.msi.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.28b/Galleon%201.1.28.msi.sha1))
+
 ## Galleon 1.1.27b (Oct 6, 2021)
 
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.27b/Galleon-1.1.27.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.27b/Galleon-1.1.27.dmg.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.1.27b/Galleon-1.1.27.dmg.sha1))
