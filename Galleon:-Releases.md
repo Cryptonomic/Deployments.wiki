@@ -9,7 +9,7 @@ It's always better to get Galleon from an app store, especially for automatic up
 ## Packages for direct installs
 
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.1b/Galleon-1.2.1.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.1b/Galleon-1.2.1.dmg.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.1b/Galleon-1.2.1.dmg.sha1))
-* [Linux deb](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.1b/galleon_1.2.1-beta_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.1b/galleon_1.2.1-beta_amd64.deb.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.1b/galleon_1.2.1-beta_amd64.deb.sha1))
+* [Linux deb](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.1b/galleon_1.2.1_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.1b/galleon_1.2.1_amd64.deb.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.1b/galleon_1.2.1_amd64.deb.sha1))
 * [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.1b/Galleon%201.2.1.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.1b/Galleon%201.2.1.msi.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.1b/Galleon%201.2.1.msi.sha1))
 
 [Earlier releases](https://github.com/Cryptonomic/Deployments/wiki/Prior-Releases-&-Download-Links) are available for historical purposes only.
