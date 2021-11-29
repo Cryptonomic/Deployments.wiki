@@ -1,4 +1,4 @@
-# Current Release: Galleon 1.2.5b (Nov 23, 2021)
+# Current Release: Galleon 1.2.6b (Nov 29, 2021)
 
 It's always better to get Galleon from an app store, especially for automatic updates! Windows and Linux users can now get Galleon using app stores.
 
@@ -8,9 +8,9 @@ It's always better to get Galleon from an app store, especially for automatic up
 
 ## Packages for direct installs
 
-* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.5b/Galleon-1.2.5.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.5b/Galleon-1.2.5.dmg.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.5b/Galleon-1.2.5.dmg.sha1))
-* [Linux deb](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.5b/galleon_1.2.5_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.5b/galleon_1.2.5_amd64.deb.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.5b/galleon_1.2.5_amd64.deb.sha1))
-* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.5b/Galleon%201.2.5.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.5b/Galleon%201.2.5.msi.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.5b/Galleon%201.2.5.msi.sha1))
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.6b/Galleon-1.2.6.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.6b/Galleon-1.2.6.dmg.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.6b/Galleon-1.2.6.dmg.sha1))
+* [Linux deb](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.6b/galleon_1.2.6_amd64.deb) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.6b/galleon_1.2.6_amd64.deb.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.6b/galleon_1.2.6_amd64.deb.sha1))
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.6b/Galleon%201.2.6.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.6b/Galleon%201.2.6.msi.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.6b/Galleon%201.2.6.msi.sha1))
 
 [Earlier releases](https://github.com/Cryptonomic/Deployments/wiki/Prior-Releases-&-Download-Links) are available for historical purposes only.
 
