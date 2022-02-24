@@ -1,4 +1,4 @@
-# Current Release: Galleon 1.2.8b (Feb 15, 2022)
+# Current Release: Galleon 1.2.9b (Feb 23, 2022)
 
 It's always better to get Galleon from an app store, especially for automatic updates! Windows and Linux users can now get Galleon using app stores.
 
@@ -8,7 +8,7 @@ It's always better to get Galleon from an app store, especially for automatic up
 
 ## Packages for direct installs
 
-* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.8b/Galleon-1.2.8.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.8b/Galleon-1.2.8.dmg.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.8b/Galleon-1.2.8.dmg.sha1))
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.9b/Galleon-1.2.9.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.9b/Galleon-1.2.9.dmg.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.9b/Galleon-1.2.9.dmg.sha1))
 
 [Earlier releases](https://github.com/Cryptonomic/Deployments/wiki/Prior-Releases-&-Download-Links) are available for historical purposes only.
 
