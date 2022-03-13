@@ -9,6 +9,7 @@ It's always better to get Galleon from an app store, especially for automatic up
 ## Packages for direct installs
 
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.9b/Galleon-1.2.9.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.9b/Galleon-1.2.9.dmg.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.9b/Galleon-1.2.9.dmg.sha1))
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.9b/Galleon%201.2.9.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.9b/Galleon%201.2.9.msi.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.2.9b/Galleon%201.2.9.msi.sha1))
 
 [Earlier releases](https://github.com/Cryptonomic/Deployments/wiki/Prior-Releases-&-Download-Links) are available for historical purposes only.
 
