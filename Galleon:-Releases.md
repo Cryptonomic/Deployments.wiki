@@ -1,4 +1,4 @@
-# Current Release: Galleon 1.3.2b (Apr 20, 2022)
+# Current Release: Galleon 1.3.3b (Jun 3, 2022)
 
 ## App store downloads
 
@@ -10,8 +10,8 @@ Downloading from an app store allows you to receive automatic updates for each n
 
 ## Direct installs
 
-* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.2b/Galleon-1.3.2.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.2b/Galleon-1.3.2.dmg.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.2b/Galleon-1.3.2.dmg.sha1))
-* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.2b/Galleon%201.3.2.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.2b/Galleon%201.3.2.msi.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.2b/Galleon%201.3.2.msi.sha1))
+* [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.3b/Galleon-1.3.3.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.3b/Galleon-1.3.3.dmg.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.3b/Galleon-1.3.3.dmg.sha1))
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.3b/Galleon%201.3.3.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.3b/Galleon%201.3.3.msi.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.3b/Galleon%201.3.3.msi.sha1))
 
 [Earlier releases](https://github.com/Cryptonomic/Deployments/wiki/Prior-Releases-&-Download-Links) are available for historical purposes only.
 
