@@ -4,7 +4,7 @@
 
 Downloading from an app store allows you to receive automatic updates for each new release. 
 
-- macOS: https://apps.apple.com/us/app/galleon-wallet/id1511962480?mt=12 (**macOS app store builds are currently on version 1.2.1. Please update with a direct install instead**)
+- macOS: https://apps.apple.com/us/app/galleon-wallet/id1511962480?mt=12 (**macOS app store builds are currently on version 1.3.4. Due to app store compliance issues, we had to disable features like dapp connectivity and the NFT gallery. To use these features please update with a direct install below for MacOS instead**)
 - Windows: https://www.microsoft.com/en-us/p/galleon/9mt4b7r52d0g
 - Linux: https://snapcraft.io/galleon
 
