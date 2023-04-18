@@ -1,4 +1,4 @@
-# Current Release: Galleon 1.3.5b
+# Current Release: Galleon 1.3.6b
 
 ## App store downloads
 
@@ -11,6 +11,7 @@ Downloading from an app store allows you to receive automatic updates for each n
 ## Direct installs
 
 * [MacOS](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.6b/Galleon-1.3.6.dmg) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.6b/Galleon-1.3.6.dmg.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.6b/Galleon-1.3.6.dmg.sha1))
+* [Windows](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.6b/Galleon%201.3.6.msi) ([MD5](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.6b/Galleon%201.3.6.msi.md5), [sha256](https://cryptonomic-wallet.nyc3.digitaloceanspaces.com/release_1.3.6b/Galleon%201.3.6.msi.sha1))
 
 [Earlier releases](https://github.com/Cryptonomic/Deployments/wiki/Prior-Releases-&-Download-Links) are available for historical purposes only.
 
